@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111315">
+  <meta name="description" content="브라우저에서 사용하는 BCSFE 콘솔">
+  <title>BCSFE</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main class="app" id="top">
+    <header class="topbar">
+      <div class="brand-row">
+        <a class="brand" href="#top">BCSFE</a>
+        <span class="status" id="statusPill"><i></i><span id="statusText">연결 안 됨</span></span>
+      </div>
+
+      <div class="toolbar">
+        <label class="sr-only" for="accessKey">접속 코드</label>
+        <input id="accessKey" type="password" autocomplete="off" placeholder="접속 코드">
+        <button id="connect" class="control-button primary" type="button">연결</button>
+        <input id="fileInput" type="file" hidden>
+        <button id="chooseFile" class="control-button" type="button">파일 전송</button>
+        <button id="copyPath" class="control-button" type="button" hidden>경로 복사</button>
+        <button id="clearTerminal" class="control-button" type="button">지우기</button>
+        <button id="stop" class="control-button stop" type="button" disabled>종료</button>
+      </div>
+    </header>
+
+    <div class="connection-message" id="connectionMessage" role="status" aria-live="polite">
+      서버를 실행한 뒤 접속 코드를 입력해 주세요.
+    </div>
+
+    <section class="console" aria-label="BCSFE 콘솔">
+      <pre id="terminalOutput" class="console-output" aria-live="polite">BCSFE에 연결하면 출력이 여기에 표시됩니다.
+</pre>
+      <form class="console-input" id="terminalForm">
+        <label class="prompt" for="terminalInput">&gt;</label>
+        <input id="terminalInput" type="text" autocomplete="off" spellcheck="false" placeholder="입력" disabled>
+        <button id="sendInput" type="submit" disabled>전송</button>
+      </form>
+    </section>
+  </main>
+  <script src="./config.js"></script>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>
