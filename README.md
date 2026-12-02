@@ -4,15 +4,6 @@
 [![Java](https://img.shields.io/badge/Java-27-ED8B00.svg?logo=openjdk&logoColor=orange)](https://www.azul.com/)
 [![License](https://img.shields.io/badge/License-GPL--3.0-green?logo=gnu&logoColor=green)](https://www.gnu.org/licenses/gpl-3.0.html)
 
-
-## 구성
-
-- `app.py`: FastAPI 서버, BCSFE 프로세스 실행, WebSocket 통신, 파일 업로드
-- `frontend/`: 서버와 함께 제공되는 웹 화면
-- `docs/`: GitHub Pages에 올릴 정적 프론트엔드
-- `workspace/`: BCSFE 실행 작업 디렉터리
-- `uploads/`: 브라우저에서 업로드한 파일 임시 저장 위치
-
 ## Windows에서 실행
 
 1. Python 3.9 이상을 설치합니다.
