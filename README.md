@@ -3,7 +3,7 @@
 [![Gradle](https://img.shields.io/badge/Gradle-9.8-blue?style=flat-square&logo=gradle&logoColor=blue)](https://gradle.org)
 [![Java](https://img.shields.io/badge/Java-27-ED8B00.svg?logo=openjdk&logoColor=orange)](https://www.azul.com/)
 [![License](https://img.shields.io/badge/License-GPL--3.0-green?logo=gnu&logoColor=green)](https://www.gnu.org/licenses/gpl-3.0.html)
-[![BCSFE](https://img.shields.io/badge/GitHub-BCSFE-white?logo=github)](https://codeberg.org/fieryhenry/BCSFE-Python)
+[![BCSFE](https://img.shields.io/badge/GitHub-BCSFE-white?logo=github)](https://github.com/fieryhenry/BCSFE-Python)
 
 ## Windows에서 실행
 
