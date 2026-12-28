@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c892546a-7969-4906-a3e5-d0f29414a8a1" name="변경" comment="fix: readme fix" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="23" />
+  </component>
+  <component name="Git.Settings">
+    <option name="PUSH_AUTO_UPDATE" value="true" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;rkdgus127&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/rkdgus127/BCSFE-Web.git&quot;,
+    &quot;accountId&quot;: &quot;8ea14e78-6638-4859-81af-8a4955f89f9e&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.148578600732345" />
+      <entry key="MS500" value="3.2685512134458277" />
+      <entry key="S2" value="9.956638355035357" />
+      <entry key="S5" value="14.378829765663896" />
+      <entry key="S10" value="16.47267631031093" />
+      <entry key="S30" value="18.103533409802985" />
+      <entry key="S60" value="18.54460813210826" />
+      <entry key="M2" value="18.770482835851134" />
+      <entry key="M5" value="18.926638745630903" />
+      <entry key="M10" value="19.626849058837152" />
+      <entry key="M15" value="21.184330407932" />
+      <entry key="M30" value="26.27564740073405" />
+      <entry key="H1" value="32.2203781902442" />
+      <entry key="H2" value="36.81390710438035" />
+      <entry key="H4" value="39.677187521266106" />
+      <entry key="D1" value="42.411291125709596" />
+      <entry key="W1" value="42.91500187959769" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.1116947047928578" />
+      <entry key="MS500" value="3.2409827591869393" />
+      <entry key="S2" value="9.928777278954328" />
+      <entry key="S5" value="14.361212901647546" />
+      <entry key="S10" value="16.462282224546414" />
+      <entry key="S30" value="18.099651654785223" />
+      <entry key="S60" value="18.542610515114934" />
+      <entry key="M2" value="18.769469473436782" />
+      <entry key="M5" value="18.926229378472335" />
+      <entry key="M10" value="19.626635283396418" />
+      <entry key="M15" value="21.184174286956353" />
+      <entry key="M30" value="26.275546958762114" />
+      <entry key="H1" value="32.22031484494934" />
+      <entry key="H2" value="36.81387034937212" />
+      <entry key="H4" value="39.677167557891465" />
+      <entry key="D1" value="42.411287545906475" />
+      <entry key="W1" value="42.9150013615472" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MtxbQK1O6xE53VJA3uzqR1xcuK" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "com.github.patou.gitmoji.migration-offered": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/user/OneDrive/바탕 화면/게임/플러그인/BCSFE-Web",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "프로젝트",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "configurable.group.tools"
+  }
+}]]></component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [],
+  &quot;modificationCount&quot;: 1
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="디폴트 작업">
+      <changelist id="c892546a-7969-4906-a3e5-d0f29414a8a1" name="변경" comment="" />
+      <created>1796183735109</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796183735109</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value=":bug: 비동기 프로그램이 가끔 작동하지않는 오류 수정" />
+    <MESSAGE value=":sparkles: 최적화 가동!" />
+    <MESSAGE value="fix: now we can start this program by website" />
+    <MESSAGE value="fix: readme fix" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix: readme fix" />
+  </component>
+</project>
