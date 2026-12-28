@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: bcsfe-web
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: BCSFE_WEB_KEY
+        generateValue: true
+      - key: BCSFE_DATA_DIR
+        value: /var/data
+    disk:
+      name: bcsfe-data
+      mountPath: /var/data
+      sizeGB: 1
