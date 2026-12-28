@@ -1,9 +1,9 @@
 [project]
 name = "bcsfe-web-console"
 version = "0.1.1"
-description = "A browser console interface for the BCSFE Python editor"
+description = "A browser console interface for the Battle Cat Python editor"
 requires-python = ">=3.9"
-license = { text = "GPL-3.0-or-later" }
+license = { text = "GPL-3.0" }
 
 [tool.ruff]
 line-length = 100
