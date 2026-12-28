@@ -21,16 +21,13 @@
         <label class="sr-only" for="accessKey">접속 코드</label>
         <input id="accessKey" type="password" autocomplete="off" placeholder="접속 코드">
         <button id="connect" class="control-button primary" type="button">연결</button>
-        <input id="fileInput" type="file" hidden>
-        <button id="chooseFile" class="control-button" type="button">파일 전송</button>
-        <button id="copyPath" class="control-button" type="button" hidden>경로 복사</button>
         <button id="clearTerminal" class="control-button" type="button">지우기</button>
         <button id="stop" class="control-button stop" type="button" disabled>종료</button>
       </div>
     </header>
 
     <div class="connection-message" id="connectionMessage" role="status" aria-live="polite">
-      서버를 실행한 뒤 접속 코드를 입력해 주세요.
+      접속 코드를 입력해 주세요.
     </div>
 
     <section class="console" aria-label="BCSFE 콘솔">
@@ -43,7 +40,6 @@
       </form>
     </section>
   </main>
-  <script src="./config.js"></script>
   <script src="./assets/app.js" defer></script>
 </body>
 </html>
