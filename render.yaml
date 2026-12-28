@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: bcsfe-web-console
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: BCSFE_WEB_KEY
+        generateValue: true
